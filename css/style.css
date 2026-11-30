@@ -1015,6 +1015,11 @@
     color: var(--accent);
   }
 
+  .gear-list {
+    display: grid;
+    gap: var(--space-6);
+  }
+
   .gear-card {
     display: grid;
     grid-template-columns: minmax(260px, 0.85fr) minmax(0, 1.15fr);
