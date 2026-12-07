@@ -193,19 +193,19 @@
       "id": "wifi_analyzer",
       "name": "ポータブルCUI Wi-Fiアナライザー",
       "shortName": "wifi_analyzer",
-      "version": "v1.5.2",
+      "version": "v1.5.3",
       "category": "network",
       "categoryLabel": "ネットワーク診断",
       "uiType": "CLI",
       "os": "Windows 10 (1809以降) / 11 (64bit)",
       "binaryName": "wifi_analyzer.exe",
-      "binarySize": "264 KB",
+      "binarySize": "419 KB",
       "requiresAdmin": false,
       "permissionLabel": "管理者権限不要",
       "summary": "周囲の Wi-Fi 電波の混雑状況やチャネル重複を調査し、通信途切れの原因確認や設定見直しに役立つ軽量ポータブル診断ツールです。",
       "highlights": [
-        "ダブルクリック実行だけで周辺のアクセスポイントと混雑度を即座に可視化",
-        "ルーター設定変更前後の効果比較（--diff）や CSV 出力に対応",
+        "CRT 静的リンク単一実行ファイルでダブルクリックだけで周辺 AP と混雑度を即座に可視化",
+        "Wi-Fi 7 (EHT) / Wi-Fi 6E (6GHz) 標準準拠解析、設定変更比較（--diff）、CSV / JSON 出力に対応",
         "外部通信や PC 設定変更を行わず、標準ユーザー権限のまま安全に計測"
       ],
       "keywords": [
