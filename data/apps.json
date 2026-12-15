@@ -25,20 +25,20 @@
       "id": "p2f",
       "name": "P2F (2-Pane Filer)",
       "shortName": "p2f",
-      "version": "v0.8.4",
+      "version": "v0.9.2",
       "category": "file-backup",
       "categoryLabel": "ファイル・バックアップ",
       "uiType": "GUI",
       "os": "Windows 10 / 11 (64bit)",
       "binaryName": "p2f.exe",
-      "binarySize": "923 KB",
+      "binarySize": "973 KB",
       "requiresAdmin": false,
       "permissionLabel": "標準ユーザーで動作",
       "summary": "スクリーンリーダーでの読み上げとキーボード操作を最優先に設計した、超軽量・高速なツインペインファイルマネージャーです。",
       "highlights": [
-        "NVDA・PC-Talker・ナレーター向け UI Automation 読み上げ通知とロービジョン配慮のアクティブペイン強調",
-        "ZIP・7z・TAR 書庫を通常フォルダと同様に閲覧・編集・展開できる仮想フォルダ統合",
-        "CRT 静的リンク単一 exe・高 DPI、左右独立ソート、F5/F6 実行前確認、完了音の消音既定・控えめ音色切替に対応"
+        "NVDA・PC-Talker・ナレーター向け UI Automation 読み上げ通知とロービジョン配慮（WCAG 2.2 AA準拠コントラスト・アクティブ枠強調）",
+        "ZIP・7z・TAR 書庫の仮想フォルダ閲覧および LAN ネットワーク共有フォルダ閲覧（認証・即時キャンセル対応）を統合",
+        "CRT 静的リンク単一 exe・高 DPI、左右独立ソート矢印表示、F5/F6 実行前確認、完了音の消音既定・控えめ音色切替に対応"
       ],
       "keywords": [
         "ファイラー",
