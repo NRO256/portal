@@ -294,19 +294,19 @@
       "id": "agy-launcher",
       "name": "AGY Launcher",
       "shortName": "agy-launcher",
-      "version": "v0.6.1",
+      "version": "v0.7.0",
       "category": "system",
       "categoryLabel": "システム管理",
       "uiType": "GUI",
       "os": "Windows 11 (64bit)",
       "binaryName": "agy-launcher.exe",
-      "binarySize": "622 KB",
+      "binarySize": "646 KB",
       "requiresAdmin": false,
       "permissionLabel": "管理者権限不要",
       "summary": "Antigravity CLI (agy) の起動設定・モデル選択・プラグイン管理を、キーボード操作とスクリーンリーダー配慮で手軽に行える軽量 Win32 GUI ランチャーです。",
       "highlights": [
-        "モデル・思考強度・プロファイル・作業フォルダを GUI から選択して agy を即座に起動",
-        "インストール済みプラグインの一覧・詳細表示、インストール・インポート・検証（ドラッグ＆ドロップ対応）を搭載",
+        "OS ライト／ダーク動的追従・独自アイコン・ウィンドウ位置サイズ保存・縦リサイズ連動プレビューに対応",
+        "インストール済みプラグインの一覧・詳細表示、コンテキストメニュー、インストール・インポート・検証（D&D対応）を搭載",
         "CRT 静的リンク単一実行ファイル、UIA 読み上げ通知、複数行欄の Tab 脱出などアクセシビリティに配慮"
       ],
       "keywords": [
