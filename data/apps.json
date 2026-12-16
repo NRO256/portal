@@ -60,20 +60,20 @@
       "id": "appcenter",
       "name": "WinGet アプリセンター",
       "shortName": "WinGet App Center",
-      "version": "v0.14.0",
+      "version": "v0.15.0",
       "category": "system",
       "categoryLabel": "システム管理",
       "uiType": "GUI",
       "os": "Windows 10 / 11 (64bit)",
       "binaryName": "appcenter.exe",
-      "binarySize": "612 KB",
+      "binarySize": "680 KB",
       "requiresAdmin": false,
       "permissionLabel": "標準ユーザー（導入ソフトによりUAC）",
       "summary": "Windows 標準パッケージ管理機能「winget」を、マウスでもキーボードでも分かりやすく操作できるポータブル GUI ツールです。",
       "highlights": [
-        "VC++ランタイム不要の静的リンク単一実行ファイル＆書き込み保護フォルダ自動フォールバック対応",
-        "スクロール・部分コピー対応の詳細画面、モダンフォルダ選択、Esc即時キャンセル（Job Object）を搭載",
-        "OS標準フォント自動取得、音声通知ON/OFF切替、状態別カラー強調、列ソート、Per-Monitor v2 高DPI対応"
+        "OS ライト／ダーク／ハイコントラスト動的追従、独自アイコン、WCAG AA 配色、Per-Monitor v2 高 DPI に対応",
+        "仮想リスト（LVS_OWNERDATA）と120ms絞り込みデバウンス、ウィンドウ配置復元、単一起動制御を搭載",
+        "VC++ ランタイム不要・静的リンク単一 exe、UIA ライブ通知、詳細等幅・リサイズ表示、Esc 即時キャンセル対応"
       ],
       "keywords": [
         "winget",
