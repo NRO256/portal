@@ -227,20 +227,20 @@
       "id": "zerohop",
       "name": "ZeroHop",
       "shortName": "ZeroHop",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "network",
       "categoryLabel": "ネットワーク診断",
       "uiType": "GUI",
       "os": "Windows 11 (64bit)",
       "binaryName": "ZeroHop.exe",
-      "binarySize": "1,811 KB",
+      "binarySize": "1,857 KB",
       "requiresAdmin": false,
       "permissionLabel": "管理者権限不要（初回のみFW許可推奨）",
       "summary": "履歴をディスクに残さず、Argon2id + ChaCha20-Poly1305 でエンドツーエンド暗号化する Windows 11 向けポータブル P2P LAN メッセンジャーです。",
       "highlights": [
         "会話履歴をディスクに保存せず、終了時やログアウト時にメモリを安全に消去",
-        "最大 50 MiB の暗号化ファイル転送（一時暗号化チャンクのゼロ上書き削除）に対応",
-        "UIA 新着自動読み上げ、Ctrl+L 画面ロック、時限自動ログアウト、簡易疎通診断を搭載"
+        "独自アイコン・OS ライト／ダーク動的追従・会話一覧カスタム描画・スプリッター／ウィンドウ復元に対応",
+        "最大 50 MiB の暗号化ファイル転送、UIA 新着自動読み上げ、Ctrl+L 画面ロック、時限自動ログアウトを搭載"
       ],
       "keywords": [
         "LANメッセンジャー",
