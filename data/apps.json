@@ -323,6 +323,41 @@
       "screenshot": "",
       "screenshotAlt": "",
       "order": 9
+    },
+    {
+      "id": "netprofile",
+      "name": "NetProfile",
+      "shortName": "NetProfile",
+      "version": "v0.3.0",
+      "category": "network",
+      "categoryLabel": "ネットワーク診断",
+      "uiType": "GUI",
+      "os": "Windows 10 / 11 (64bit)",
+      "binaryName": "netprofile.exe",
+      "binarySize": "595 KB",
+      "requiresAdmin": false,
+      "permissionLabel": "標準ユーザー（適用時のみUAC昇格）",
+      "summary": "自宅・職場などの IPv4 / IPv6 ネットワーク構成をプロファイルとして保存し、自動ロールバック付きで安全に切り替えられるポータブル Win32 GUI ツールです。",
+      "highlights": [
+        "通常権限 GUI 本体と管理者権限ワーカーの 2-EXE 権限分離構成により、閲覧・編集は標準権限のまま安全に操作",
+        "適用前のマルチホーム自動スナップショット・途中失敗時自動ロールバック・Ctrl+Z ワンクリック復元を搭載",
+        "Windows 11 ダークモード動的追従・独自アイコン・高 DPI・仮想 ListView・UIA 読み上げなどアクセシビリティに配慮"
+      ],
+      "keywords": [
+        "IP切替",
+        "IPv4",
+        "IPv6",
+        "DNS",
+        "ネットワーク設定",
+        "プロファイル",
+        "アクセシビリティ"
+      ],
+      "repoUrl": "https://github.com/NRO256/NetProfile",
+      "releaseUrl": "https://github.com/NRO256/NetProfile/releases/latest",
+      "issuesUrl": "https://github.com/NRO256/NetProfile/issues",
+      "screenshot": "",
+      "screenshotAlt": "",
+      "order": 10
     }
   ]
 }
