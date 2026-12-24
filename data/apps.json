@@ -369,20 +369,20 @@
       "id": "quickcard",
       "name": "QuickCard",
       "shortName": "QuickCard",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "category": "productivity",
       "categoryLabel": "日常・個人管理",
       "uiType": "GUI",
       "os": "Windows 11 (64bit)",
       "binaryName": "QuickCard.exe",
-      "binarySize": "609 KB",
+      "binarySize": "717 KB",
       "requiresAdmin": false,
       "permissionLabel": "標準ユーザーで動作",
       "summary": "スクリーンリーダーでの読み上げとキーボード操作に最適化された、完全ポータブルな Windows 11 向け住所録ソフトウェアです。",
       "highlights": [
-        "Windows 11 ライト／ダーク動的追従・Per-Monitor DPI v2 高 DPI・UIA 読み上げ通知・独自アイコンに対応",
-        "複数語 AND 検索・欠損値フィルタ 11 種・カテゴリー管理・チェック済み項目の一括操作を搭載",
-        "vCard 3.0 出力・メーリングリスト出力・全件カンマ区切り出力・スマホ登録用 QR コード表示に対応"
+        "vCard（2.1/3.0/4.0）インポート・エクスポート、メーリングリスト出力、全件カンマ区切り出力、スマホ登録用 QR コード表示に対応",
+        "右クリックからの既定メーラー起動（mailto:）・Google マップ住所表示、および一覧・編集画面での Ctrl+Z / Ctrl+Y 変更履歴を搭載",
+        "Windows 11 ライト／ダーク動的追従・高 DPI・UIA 読み上げ通知・複数語 AND 検索・欠損値フィルタ 11 種に対応"
       ],
       "keywords": [
         "住所録",
