@@ -49,9 +49,21 @@ ruff check scripts/sync_apps.py tests/test_portal.py
 
 ## 4. 掲載ソフトウェア一覧
 
+### ファイル・バックアップ
 - P2F (2-Pane Filer) — 2画面ファイルマネージャー
 - Robocopy-GUI — Windows 標準 robocopy 安全操作 GUI
 - WindowsImageBackup GUI (WIB-GUI) — システムイメージ作成・確認 GUI
+
+### システム管理
 - WinGet アプリセンター — WinGet パッケージ管理 GUI
+- Windows Maintenance Kit (WMK) — Windows システム修復・保守 GUI
+- AGY Launcher (`agy-launcher`) — Antigravity CLI 起動・プラグイン管理 GUI
+
+### ネットワーク診断
 - NetChecker Portable — 5段階ネットワーク診断ツール
 - ポータブルCUI Wi-Fiアナライザー (`wifi_analyzer`) — Wi-Fi 電波混雑・チャネル診断ツール
+- ZeroHop — ゼロ永続化・エンドツーエンド暗号化 P2P LAN メッセンジャー
+- NetProfile — IPv4 / IPv6 ネットワークプロファイル切替 GUI
+
+### 日常・個人管理
+- QuickCard — キーボード・スクリーンリーダー最適化のポータブル住所録 GUI

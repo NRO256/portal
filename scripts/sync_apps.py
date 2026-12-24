@@ -204,7 +204,7 @@ def render_manifest_html(data: dict[str, Any]) -> str:
             '              <span class="manifest__meter" aria-hidden="true">'
             f'<span class="manifest__bar manifest__bar--{ui_kind}" style="--bar: {pct}%"></span>'
             "</span>\n"
-            f'              <span class="manifest__size">{kb} KB</span>\n'
+            f'              <span class="manifest__size">{kb:,} KB</span>\n'
             "            </a>"
         )
 
@@ -294,7 +294,7 @@ def render_single_entry(idx: int, app: dict[str, Any]) -> str:
                 <dl class="app-entry__specs">
                   <div class="spec-row">
                     <dt>ファイル</dt>
-                    <dd><code class="mono">{binary_name}</code><span class="spec-size">{kb} KB</span></dd>
+                    <dd><code class="mono">{binary_name}</code><span class="spec-size">{kb:,} KB</span></dd>
                   </div>
                   <div class="spec-row">
                     <dt>対象OS</dt>
