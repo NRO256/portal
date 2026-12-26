@@ -132,20 +132,20 @@
       "id": "wib-gui",
       "name": "WindowsImageBackup GUI",
       "shortName": "WIB-GUI",
-      "version": "v0.2.0",
+      "version": "v1.0.0",
       "category": "file-backup",
       "categoryLabel": "ファイル・バックアップ",
       "uiType": "GUI",
       "os": "Windows 10 / 11 (64bit)",
       "binaryName": "WIB-GUI.exe",
-      "binarySize": "326 KB",
+      "binarySize": "485 KB",
       "requiresAdmin": true,
       "permissionLabel": "管理者権限必須（起動時UAC昇格）",
       "summary": "Windows 標準のシステムイメージ作成コマンド「wbadmin.exe」を、初心者やスクリーンリーダー利用者でも安全に扱えるポータブル GUI です。",
       "highlights": [
-        "ドライブ選択・保存先チェック・空き容量不足の事前警告とコマンド確認を実行",
-        "ローカルおよびネットワーク共有の既存イメージ取得と復元手順・印刷出力に対応",
-        "実行中のスリープ抑止、進捗表示、ログ保存、安全な中断機能を搭載"
+        "Windows 11 ダークモード動的追従・独自アイコン・ウィンドウ位置復元・UIA 読み上げ通知・多重起動防止に対応",
+        "ドライブ選択・同一物理ディスク/空き容量不足の事前検証・エラー原因候補の日本語補足・復元手順の保存/印刷を搭載",
+        "CRT 静的リンク単一 exe、スリープ抑止、安全な中断機能、ローカル/ネットワーク共有の既存イメージ確認に対応"
       ],
       "keywords": [
         "wbadmin",
