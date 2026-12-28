@@ -29,7 +29,7 @@
       "id": "p2f",
       "name": "P2F (2-Pane Filer)",
       "shortName": "p2f",
-      "version": "v1.0.4",
+      "version": "v1.0.5",
       "category": "file-backup",
       "categoryLabel": "ファイル・バックアップ",
       "uiType": "GUI",
